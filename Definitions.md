@@ -1,5 +1,4 @@
-# Definitions
-This section defines the profiles that are used in the Demographic Profile App. These definitions will guide the data standarization for the downloaded ACS Tables.
+This section defines the profiles that are used in the Demographic Profile App. These definitions will guide the data standardization for the downloaded ACS Tables.
 
 ---
 
@@ -7,7 +6,7 @@ This section defines the profiles that are used in the Demographic Profile App. 
 
 - ***Senior Population:*** is defined as the total population over the age group of 64.
 
-- ***Minority Population:*** is defined as persons who reported their ethnicity and race as a group other than non-Hispanix white-alone [^Minority-Defination] [^Majority-Minority] [^About-Race].
+- ***Minority Population:*** is defined as persons who reported their ethnicity and race as a group other than non-Hispanic white-alone [^Minority-Definition] [^Majority-Minority] [^About-Race].
 
 - ***Disability Data:*** Disability data come from the American Community Survey (ACS), the Survey of Income and Program Participation (SIPP), and the Current Population Survey (CPS).[^About-Disability]
 
@@ -15,7 +14,7 @@ This section defines the profiles that are used in the Demographic Profile App. 
 
 - ***Low-Income:*** Low-Income data is the same as ACS Poverty data *- ACS Table C17002 -* and is classified into these three categories [^About-Poverty-Ratio]:  
   - *Severe Poverty:* ratios below **0.50**. 
-  - *Below Poverty:* ratios below **1.00** are below the offical poverty definition. 
+  - *Below Poverty:* ratios below **1.00** are below the official poverty definition. 
   - *Near Poverty:* Those with ratios at or above **1.00** but less than **1.25** percent.
 
 

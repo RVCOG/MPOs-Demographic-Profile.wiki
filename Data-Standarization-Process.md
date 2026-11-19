@@ -1,9 +1,9 @@
-## Standardizing ACS Tables
+# Standardizing ACS Tables
 After downloading the required data, we will need to prepare the table for GIS Software use and for the Demographic Viewer App. Each ACS Table will require it's own uniqe data standarization - from the data to calculate, data to remove, and data to represent in the app. 
 
 The following steps go over the a general process that should be implemented to all tables:
 
-### 1) Preparing Work Environment
+## 1) Preparing Work Environment
 - Create new directory for the work.   
 - Save a new copy of the table and add **"Data-Profile-Name"** and **"Standarized"** to the end of the name. 
    - For example:   
@@ -24,7 +24,7 @@ The following steps go over the a general process that should be implemented to 
 
 
 
-### 2) Standarizing Table Header
+## 2) Standarizing Table Header
 
 1) Prepare Table Header
    - Rename [Geography, Geographic Area Name] columns to [GEO_ID, NAME]
@@ -37,7 +37,7 @@ The following steps go over the a general process that should be implemented to 
    - ~~Delete the coded header and use the descriptive header instead~~
 
 
-### 3) Adding New Columns
+## 3) Adding New Columns
 
 1) Adding New columns:
    
@@ -95,12 +95,12 @@ The following steps go over the a general process that should be implemented to 
           - multiple by a 100 to convert to percentages  
 
 
-### 4) Simplifing Dataset
+## 4) Simplifing Dataset
 Every Table will have a different approach to what a simplified dataset looks like. Currently the data simplification going to follow *Title VI needs specifically*. In the future this might be adjusted to a broader scoope. 
 
 --- 
 
-#### ***Sex by Age (B01001)*** 
+### ***Sex by Age (B01001)*** 
 Table metadata and data simplifing direction: 
 
 |    |Des.|

@@ -1,4 +1,3 @@
-# Data Standarization Process   
 ## Standardizing ACS Tables
 After downloading the required data, we will need to prepare the table for GIS Software use and for the Demographic Viewer App. Each ACS Table will require it's own uniqe data standarization - from the data to calculate, data to remove, and data to represent in the app. 
 

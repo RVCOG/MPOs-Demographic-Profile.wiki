@@ -54,7 +54,7 @@ Two common code systems are:
 
 ### Overview
 
-The Census Bureau has published FIPS codes in census products for more than 30 years.
+The Census Bureau has published FIPS codes[^2] in census products for more than 30 years.
 
 FIPS codes are assigned alphabetically by geographic name for:
 
@@ -213,3 +213,4 @@ Example:
 ```
 
 [^1]: https://www.test.census.gov/programs-surveys/geography/guidance/geo-identifiers.html
+[^2]: https://www.census.gov/library/reference/code-lists/ansi.html
